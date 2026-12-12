@@ -29,7 +29,7 @@
 		"@types/node": "24.19.4",
 		"electron": "43.9.1",
 		"esbuild": "0.28.2",
-		"obsidian": "1.14.4",
+		"obsidian": "1.16.0",
 		"typescript": "5.9.3"
 	}
 }
